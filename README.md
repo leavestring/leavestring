@@ -1,6 +1,6 @@
 # 你好，我是 leavestring 👋
 
-软件工程在读，关注 Agent 应用、AI 辅助开发和 Windows 桌面工具。最近在维护弦码 CLI，探索怎么让编程 Agent 更顺手地接入自己的模型，也让文件改动和命令执行更容易审查。
+软件工程在读，关注 Agent 应用、AI 辅助开发和 Windows 桌面工具。最近在维护弦码 CLI，探索怎么让编程 Agent 更顺手地接入自己的模型，也让文件改动和命令执行更容易审查。If you would like further opportunities for discussion, please feel free to reach out via email- xyu35444@gamil.com
 
 ## 个人项目
 
