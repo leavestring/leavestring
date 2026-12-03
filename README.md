@@ -2,7 +2,7 @@
 
 软件工程本科在读，关注 **AI Agent 应用开发与 RAG**，尤其是工具调用、混合检索、重排和问答评测。最近在维护弦码 CLI 和 CareerMind，也会做一些 Windows 桌面工具。
 
-**实习意向：正在寻找武汉的 AI Agent 应用开发方向实习，也关注 RAG 知识库构建与检索优化相关岗位。** 欢迎交流实习机会。
+**实习意向：正在寻找 AI Agent 应用开发方向实习，也关注 RAG 知识库构建与检索优化相关岗位。** 欢迎交流实习机会。
 
 If you would like further opportunities for discussion, please feel free to reach out via email- xyu35444@gamil.com
 
