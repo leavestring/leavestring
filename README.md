@@ -10,6 +10,12 @@
 
 在 PowerShell 运行 `npm install -g stringcode-cli`，然后在项目目录运行 `stringcode`。需要 Windows 和 Node.js 24+。 [源码](https://github.com/leavestring/stringcode-cli) · [npm](https://www.npmjs.com/package/stringcode-cli) · [版本发布](https://github.com/leavestring/stringcode-cli/releases)
 
+### CareerMind · 大学生求职决策系统（Advanced RAG）
+
+面向实习和校招，按届别、学历和到岗要求筛选岗位，比较招聘条件，并给出可追溯的引用。使用混合检索与 BGE 重排；资料不足时明确提示，不把未知条件当作满足。
+
+[源码](https://github.com/leavestring/CareerMind-RAG) · [Hugging Face 评测样例](https://huggingface.co/datasets/leavestring/careermind-job-rag-synthetic) · [技术文章：检索到了，为什么还是答错？](https://huggingface.co/datasets/leavestring/careermind-job-rag-synthetic/blob/main/careermind-rag-case-study.md)
+
 ### 其他项目
 
 - **WenMind** 把中文名言放进 Windows 11 任务栏，点击即可查看全文、作者和出处。 [WenMind-Taskbar](https://github.com/leavestring/WenMind-Taskbar)
